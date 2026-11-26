@@ -1,27 +1,32 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr" class="h-full">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Candide Ecom</title>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Candide Ecom</title>
 
-  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.3.5"
+      integrity="sha384-7t++RelBZUKYuVklRj4VH35EUtPrDekGESbbngrE48HnxerJNvab7Fb1W+QhFvNa"
+      crossorigin="anonymous"></script>
 
-  <style type="text/tailwindcss">
-    @theme {
-      --color-brand: #0f172a;
-      --color-accent: #4f46e5;
-      --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
-    }
-  </style>
+    <style type="text/tailwindcss">
+      @theme {
+        --color-brand: #0f172a;
+        --color-accent: #4f46e5;
+        --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+      }
+    </style>
 
-  <link rel="stylesheet" href="styles.css" />
-</head>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
 
-<body class="h-full bg-white text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100">
+  <body
+    class="h-full bg-red-500 text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100">
+    <div id="app" class="min-h-full">
+      <h1 class="text-2xl font-bold">This is going to be our first app</h1>
+    </div>
 
-  <div id="app" class="min-h-full"></div>
-
-  <script src="app.js" defer></script>
-</body>
+    <script src="app.js" defer></script>
+  </body>
 </html>
