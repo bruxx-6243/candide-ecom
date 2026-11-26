@@ -1,6 +1,17 @@
 # Candide Ecom
 
-Projet HTML statique avec Tailwind CSS v4 (CDN) et `app.js`.
+Projet d'apprentissage : integrer une API dans un front-end ecommerce reel.
+
+La base technique est une page HTML statique avec Tailwind CSS v4 (CDN) et
+`app.js`.
+
+## Objectif
+
+Pratiquer l'integration d'API dans un contexte ecommerce : appels `fetch`,
+etats de chargement et d'erreur, rendu des produits, panier. Le code
+d'integration vit dans `app.js`.
+
+- API utilisee : _a definir_
 
 ## Structure
 
