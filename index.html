@@ -9,9 +9,15 @@
       src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.3.5"
       integrity="sha384-7t++RelBZUKYuVklRj4VH35EUtPrDekGESbbngrE48HnxerJNvab7Fb1W+QhFvNa"
       crossorigin="anonymous"></script>
-      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=cached" />
-      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=add_circle" />
-      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20,400,0,0&icon_names=edit_square" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=cached" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=add_circle" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20,400,0,0&icon_names=edit_square" />
     <style type="text/tailwindcss">
       @theme {
         --color-brand: #0f172a;
@@ -19,54 +25,61 @@
         --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
       }
 
-      
-        /* .material-symbols-outlined {
+      /* .material-symbols-outlined {
           font-variation-settings:
           'FILL' 0,
           'wght' 400,
           'GRAD' 0,
           'opsz' 24
         } */
-
     </style>
 
     <link rel="stylesheet" href="styles.css" />
-    
   </head>
 
   <body
-    class="bg-black	--tw-bg-opacity: 1; background-color: rgba(0, 0, 0, var(--tw-bg-opacity));">
-    <div id="container" class=" flex flex-col gap-4">
-
-      <header class="header  w-full h-[70px] py-[20px] px-[30px] border-b border-white bg-black bg-fixed">
+    class="bg-black --tw-bg-opacity: 1; background-color: rgba(0, 0, 0, var(--tw-bg-opacity));">
+    <div id="container" class="flex flex-col gap-4">
+      <header
+        class="header w-full h-[70px] py-[20px] px-[30px] border-b border-white bg-black bg-fixed">
         <div id="app" class="min-h-full">
-          <h1 id="logo" class="text-[rgb(7,99,7)] text-[26px] font-extrabold">POSGRESTRORE</h1>
+          <h1 id="logo" class="text-[rgb(7,99,7)] text-[26px] font-extrabold">
+            POSGRESTRORE
+          </h1>
           <!-- <h1 class="text-2xl font-bold">This is going to be our first app</h1> -->
         </div>
       </header>
 
-      <main class="main  w-full p-[50px] flex flex-col gap-[30px]">
-
+      <main class="main w-full p-[50px] flex flex-col gap-[30px]">
         <!-- <a href="#">Add Product</a>é -->
         <div class="topButtons">
           <button class="addProduct">
-            <span class="material-symbols-outlined">
-            add_circle
-            </span>
+            <span class="material-symbols-outlined"> add_circle </span>
             Add product
           </button>
           <!-- <button class="material-symbols-outlined">cached</button> -->
-         
         </div>
-        <div id="products-container"> 
-         
-        </div>
-      
+        <div id="products-container"></div>
       </main>
     </div>
-    
 
-    
+    <button
+      id="toggleDialogButton"
+      class="bg-blue-500 text-white px-4 py-2 rounded">
+      Toggle Dialog
+    </button>
+
+    <div
+      id="dialog"
+      class="dialog h-[300px] w-[400px] bg-white fixed top-[50%] left-[50%] translate-x-[-50%] translate-y-[-50%] flex items-center justify-center hidden">
+      <button
+        id="closeDialogButton"
+        class="bg-red-500 text-white px-4 py-2 rounded">
+        Close
+      </button>
+
+      <h2 class="text-xl font-bold">This is the dialog</h2>
+    </div>
 
     <script src="app.js" defer></script>
   </body>
